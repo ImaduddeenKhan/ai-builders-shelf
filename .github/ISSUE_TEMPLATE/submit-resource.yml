@@ -1,0 +1,40 @@
+name: Submit a Project, Resource, or Community
+description: Suggest an open-source repo, learning link, or Discord server for ai-builders-shelf (no Git needed!)
+title: "[Shelf] "
+labels: ["community-submission"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Where should this live?
+      options:
+        - projects/starter-ideas.md (Project idea or community build)
+        - projects/tools-i-use.md (Useful external open-source tool)
+        - learn/01-total-beginner.md (Day 0 Beginner)
+        - learn/02-builder-to-hired.md (Year 3-4 / Portfolio)
+        - learn/03-senior-swe-to-ai-fde.md (Senior SWE → AI / FDE)
+        - learn/04-production-ai-and-fde.md (Production & Systems)
+        - communities/README.md (Discord / community link)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: e.g., Awesome Tool / Project Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct Link
+      placeholder: https://github.com/... or https://...
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: One-line idea / why it's genuinely useful
+      placeholder: Explain plainly in 1–2 lines what it solves or why beginners/builders should care.
+    validations:
+      required: true

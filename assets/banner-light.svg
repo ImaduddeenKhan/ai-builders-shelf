@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ai-builders-shelf banner">
+  <defs>
+    <pattern id="grid-l" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#11151C" fill-opacity="0.08"/>
+    </pattern>
+    <linearGradient id="accent-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5500"/>
+      <stop offset="100%" stop-color="#FF8A4C"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="1184" height="304" rx="28" fill="#F5F4F0" stroke="#11151C" stroke-opacity="0.12" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="304" rx="28" fill="url(#grid-l)"/>
+  <!-- Subtle editorial accent line -->
+  <rect x="64" y="64" width="54" height="5" rx="2.5" fill="url(#accent-l)"/>
+  <!-- Minimal shelf mark (right side) -->
+  <g transform="translate(915, 76)">
+    <rect x="0" y="0" width="210" height="168" rx="18" fill="#FFFFFF" stroke="#11151C" stroke-opacity="0.1" stroke-width="1.5"/>
+    <rect x="20" y="26" width="90" height="10" rx="5" fill="#11151C" fill-opacity="0.12"/>
+    <rect x="122" y="22" width="68" height="18" rx="9" fill="#FF5500" fill-opacity="0.14"/>
+    <text x="156" y="34.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#D94800" text-anchor="middle">OPEN PR</text>
+    <!-- Shelf rows -->
+    <rect x="20" y="58" width="170" height="24" rx="7" fill="#F5F4F0"/>
+    <circle cx="34" cy="70" r="4" fill="#059669"/>
+    <rect x="46" y="66" width="84" height="8" rx="4" fill="#11151C" fill-opacity="0.72"/>
+    <rect x="148" y="66" width="30" height="8" rx="4" fill="#11151C" fill-opacity="0.14"/>
+
+    <rect x="20" y="90" width="170" height="24" rx="7" fill="#F5F4F0"/>
+    <circle cx="34" cy="102" r="4" fill="#FF5500"/>
+    <rect x="46" y="98" width="102" height="8" rx="4" fill="#11151C" fill-opacity="0.72"/>
+    <rect x="158" y="98" width="20" height="8" rx="4" fill="#11151C" fill-opacity="0.14"/>
+
+    <rect x="20" y="122" width="170" height="24" rx="7" fill="#F5F4F0"/>
+    <circle cx="34" cy="134" r="4" fill="#11151C"/>
+    <rect x="46" y="130" width="70" height="8" rx="4" fill="#11151C" fill-opacity="0.72"/>
+    <rect x="134" y="130" width="44" height="8" rx="4" fill="#11151C" fill-opacity="0.14"/>
+  </g>
+  <!-- Title & copy -->
+  <text x="64" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2.2" fill="#11151C">ai-builders-shelf</text>
+  <text x="64" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#11151C" fill-opacity="0.72">Real AI learning paths, starter-to-prod builds, and the open-source</text>
+  <text x="64" y="204" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#11151C" fill-opacity="0.72">repos worth starring — from Day 0 to AI Engineer &amp; FDE.</text>
+  <!-- Pill chips -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    <rect x="64" y="232" width="116" height="30" rx="15" fill="#11151C"/>
+    <text x="122" y="251.5" fill="#F5F4F0" text-anchor="middle">year 1 → fde</text>
+    <rect x="192" y="232" width="136" height="30" rx="15" fill="#FFFFFF" stroke="#11151C" stroke-opacity="0.16" stroke-width="1.2"/>
+    <text x="260" y="251.5" fill="#11151C" text-anchor="middle">zero fluff</text>
+    <rect x="340" y="232" width="166" height="30" rx="15" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="423" y="251.5" fill="#047857" text-anchor="middle">prs welcome ↗</text>
+  </g>
+</svg>
